@@ -1,0 +1,286 @@
+[
+  {
+    "id": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "title": "People benefit from COPPEE",
+    "description": "COPPEE - Continuous Objective Planning, Playing, Experimentation and Execution helps people plan their lives and careers. The objective is to offer COPE as a tool to empower users to organise, prioritise, and execute their life and career goals effectively. This objective focuses on maximising the positive impact COPE can have on people's personal and professional planning journeys\n",
+    "priority": "very high",
+    "childrenIds": [
+      "52fa8bce-a2ee-43de-bf33-65f83012f6b4",
+      "dea27056-fdab-4704-bad0-af4ea3c2481c",
+      "c37f36a2-0e31-415c-a093-45f8051b6492",
+      "41f6b7c0-ac93-4688-970c-f581a0188256",
+      "f181c917-e1e0-4588-b6b3-83179666c6cc",
+      "9745ba2c-d05b-4151-9d28-b4d41c853e39",
+      "ca70988c-7627-450c-86af-321435784848",
+      "56dadbc0-1648-45e2-9386-a96bcbc040c7",
+      "2d9c24fa-5b5a-43a8-9228-5ac64379f89a",
+      "9db13e91-77a3-4d6f-bedf-cd41a03e0cc6",
+      "b73ae8a3-02a0-477b-a38f-f83e31be7896"
+    ],
+    "parentId": "39be0614-5838-4da5-ad12-589596a9b27e",
+    "importance": "medium"
+  },
+  {
+    "id": "52fa8bce-a2ee-43de-bf33-65f83012f6b4",
+    "title": "Develop a progressively improved COPE app",
+    "description": "Just focus on the functions. Don't worry too much about styling.\n",
+    "priority": "very high",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "024df9fb-43d4-4b29-a04e-ae9523a644cb",
+    "title": "Enjoy yourself",
+    "description": "",
+    "priority": "medium",
+    "childrenIds": [
+      "270bb3eb-4f5e-455f-9af0-9ed73bb94839",
+      "f7e251de-36bd-4f79-a65c-a5ebd6eb69be",
+      "d74f1c99-7d52-4a4d-93fd-b2111c9bbde4"
+    ],
+    "importance": "medium"
+  },
+  {
+    "id": "c7855c18-f7b7-4782-a3e5-7db720f0940c",
+    "title": "I am recognised as an impactful AI architect",
+    "description": "",
+    "priority": "high",
+    "childrenIds": [],
+    "parentId": "39be0614-5838-4da5-ad12-589596a9b27e",
+    "importance": "medium"
+  },
+  {
+    "id": "d6dc9bf9-5a9f-42c3-8f90-ca34b39bfde6",
+    "title": "I am appreciated for my contribution to people",
+    "description": "Being appreciated is important",
+    "priority": "high",
+    "childrenIds": [
+      "39be0614-5838-4da5-ad12-589596a9b27e"
+    ],
+    "parentId": "1a8c98be-19a5-4e5e-b278-2e40bc413652",
+    "importance": "medium"
+  },
+  {
+    "id": "270bb3eb-4f5e-455f-9af0-9ed73bb94839",
+    "title": "Take your time",
+    "description": "",
+    "priority": "medium",
+    "parentId": "024df9fb-43d4-4b29-a04e-ae9523a644cb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "f7e251de-36bd-4f79-a65c-a5ebd6eb69be",
+    "title": "Do what you like in this moment",
+    "description": "",
+    "priority": "medium",
+    "parentId": "024df9fb-43d4-4b29-a04e-ae9523a644cb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "d74f1c99-7d52-4a4d-93fd-b2111c9bbde4",
+    "title": "Enjoy the moment",
+    "description": "",
+    "priority": "medium",
+    "parentId": "024df9fb-43d4-4b29-a04e-ae9523a644cb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "1a8c98be-19a5-4e5e-b278-2e40bc413652",
+    "title": "I am loved by the people I love",
+    "description": "",
+    "priority": "high",
+    "childrenIds": [
+      "d6dc9bf9-5a9f-42c3-8f90-ca34b39bfde6"
+    ],
+    "importance": "medium"
+  },
+  {
+    "id": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "title": "Learn all the components of the development stack",
+    "description": "generating code blindly is dangerous and bad. Explan why",
+    "priority": "medium",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [
+      "05235344-ad79-49be-a3ef-348568141f17",
+      "9b6e3ab8-1ef2-4dd7-8260-78717018f8a6",
+      "dce14ded-97c7-4ca2-a4df-1e55e4b90deb",
+      "64f79c0c-87af-48e5-99cc-ecb5a6d08d6d",
+      "6e66ad97-d184-4a60-b316-f06c2fc3126a"
+    ],
+    "importance": "medium"
+  },
+  {
+    "id": "05235344-ad79-49be-a3ef-348568141f17",
+    "title": "Learn Typescript",
+    "description": "",
+    "priority": "medium",
+    "parentId": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "9b6e3ab8-1ef2-4dd7-8260-78717018f8a6",
+    "title": "Learn React",
+    "description": "",
+    "priority": "high",
+    "parentId": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "dce14ded-97c7-4ca2-a4df-1e55e4b90deb",
+    "title": "Learn Vite",
+    "description": "",
+    "priority": "medium",
+    "parentId": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "64f79c0c-87af-48e5-99cc-ecb5a6d08d6d",
+    "title": "Learn Tailwind (for styling)",
+    "description": "Should I explore Tailwind prepackaged styles?",
+    "priority": "medium",
+    "parentId": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "39be0614-5838-4da5-ad12-589596a9b27e",
+    "title": "I help people have better life",
+    "description": "",
+    "priority": "medium",
+    "parentId": "d6dc9bf9-5a9f-42c3-8f90-ca34b39bfde6",
+    "childrenIds": [
+      "c7855c18-f7b7-4782-a3e5-7db720f0940c",
+      "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb"
+    ],
+    "importance": "medium"
+  },
+  {
+    "id": "9db13e91-77a3-4d6f-bedf-cd41a03e0cc6",
+    "title": "COPE app is working well and is user friendly",
+    "description": "",
+    "priority": "medium",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "6e66ad97-d184-4a60-b316-f06c2fc3126a",
+    "title": "Learn Codex",
+    "description": "Actually, it just works so well. don't have to do much to learn it. \nBut do",
+    "priority": "medium",
+    "parentId": "dea27056-fdab-4704-bad0-af4ea3c2481c",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "c37f36a2-0e31-415c-a093-45f8051b6492",
+    "title": "Collect user feedback on app impact",
+    "description": "Gather qualitative and quantitative feedback from users about how COPE influences their life and career planning decisions.",
+    "priority": "high",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "41f6b7c0-ac93-4688-970c-f581a0188256",
+    "title": "Track user engagement and retention",
+    "description": "Monitor active usage patterns, retention rates, and user return frequency to measure ongoing value provided by COPE.",
+    "priority": "high",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "f181c917-e1e0-4588-b6b3-83179666c6cc",
+    "title": "Create and share user case studies",
+    "description": "Compile stories and testimonials from users who achieved meaningful outcomes using COPE to showcase its impact.",
+    "priority": "medium",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "9745ba2c-d05b-4151-9d28-b4d41c853e39",
+    "title": "Facilitate onboarding workshops",
+    "description": "Host live or virtual sessions to guide new users through setting up and using COPE for personal or career planning.",
+    "priority": "medium",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "ca70988c-7627-450c-86af-321435784848",
+    "title": "Keep support resources up to date",
+    "description": "Regularly update FAQs, guides, and tutorials to address the most common user queries and needs.",
+    "priority": "medium",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "56dadbc0-1648-45e2-9386-a96bcbc040c7",
+    "title": "Monitor in-app goal-setting success rates",
+    "description": "Analyze the rate at which users achieve their goals using COPE to identify areas for improvement.",
+    "priority": "high",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "2d9c24fa-5b5a-43a8-9228-5ac64379f89a",
+    "title": "Establish a referral or ambassador program",
+    "description": "Encourage satisfied users to refer others by creating a structured advocacy or rewards system.",
+    "priority": "low",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": [],
+    "importance": "medium"
+  },
+  {
+    "id": "56308919-4e04-4ff4-9cf1-c862b7a16be9",
+    "title": "Achieve financial security and freedom",
+    "description": "Ensuring stable finances to support peace of mind and freedom to make choices aligned with values.",
+    "priority": "very low",
+    "importance": "high",
+    "childrenIds": []
+  },
+  {
+    "id": "30189f7c-4ad4-430a-a664-695e8e3216ca",
+    "title": "Pursue meaningful work or purpose",
+    "description": "Engage in work or activities that align with your values and provide a sense of purpose and accomplishment.",
+    "priority": "high",
+    "importance": "high",
+    "childrenIds": []
+  },
+  {
+    "id": "a83771cd-f9af-4a0f-b150-6f1b5e06eb25",
+    "title": "Maintain physical and mental health",
+    "description": "Build habits and seek resources to promote physical and mental well-being over the long term.",
+    "priority": "high",
+    "importance": "high",
+    "childrenIds": []
+  },
+  {
+    "id": "6ce41f6d-10cb-4e8c-bd3f-004a15874586",
+    "title": "Achieve personal growth and lifelong learning",
+    "description": "Continuously challenge yourself through education, new skills, and self-development for lifelong growth and curiosity.",
+    "priority": "high",
+    "importance": "high",
+    "childrenIds": []
+  },
+  {
+    "id": "b73ae8a3-02a0-477b-a38f-f83e31be7896",
+    "title": "Build and sustain meaningful relationships",
+    "description": "Nurture close connections with family, friends, and community to feel loved and valued.",
+    "priority": "high",
+    "importance": "very high",
+    "parentId": "c9a165a6-ffe7-4069-a57d-8ce331cd6fcb",
+    "childrenIds": []
+  }
+]
